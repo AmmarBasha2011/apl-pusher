@@ -3,7 +3,7 @@
  "package": "pusher",
  "version": "1.0.0",
  "title": "مكتبة pusher للغة APL",
- "description": "مكتبة pusher للغة APL. كلمات عربية للغة APL تلف حزمة pusher.",
+ "description": "بثّ التحديثات الفورية عبر القنوات بأسماء عربية: المصادقة والتشفير والأخطاء.",
  "entry": "pusher_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
